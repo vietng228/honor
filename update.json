@@ -1,9 +1,9 @@
 {
   "packageName": "com.vxm.honor",
-  "versionCode": 33,
-  "versionName": "1.0.26",
+  "versionCode": 34,
+  "versionName": "1.0.27",
   "minSdk": 30,
-  "apkUrl": "https://vietng228.github.io/honor/downloads/HONOR-DEBLOAT-1.0.26.apk",
-  "sha256": "2c5ec1efb34f27c26f7e844f270db7e10576433a963a4547dd2ad95c78fbf628",
-  "notes": "Lưu ý: bản này đổi chữ ký, hãy gỡ bản cũ trước khi cài. Công tắc kiểu iOS cho Thiết lập (tự nhận trạng thái thật, tắt Play Protect qua ADB). Thêm công tắc 185Hz. Debloat: app hệ thống tắt bằng pm disable-user, app người dùng gỡ hẳn; lọc Người dùng/Hệ thống; bật lại app từ mục Đã tắt. Gộp Nhật ký vào tab Kết nối. Giao diện Liquid Glass rõ hơn, tràn màn hình, có vòng xoay khi đang chạy lệnh."
+  "apkUrl": "https://vietng228.github.io/honor/downloads/HONOR-DEBLOAT-1.0.27.apk",
+  "sha256": "d9734cee5399e20fbdc06f448738c2d3744a910a91ee7b014c3d9ea61b4923dd",
+  "notes": "• 185Hz chọn theo từng app: danh sách app người dùng, tích chọn rồi bấm Bật hoặc Tắt.\n• Tắt 185Hz trả app về đúng tần số quét mặc định (bản cũ khoá app ở tần số thấp).\n• Thêm nút Đưa tất cả app về mặc định để sửa máy đã bật/tắt bằng bản cũ.\n• Sửa lỗi bấm Tắt 185Hz báo \"Phiên ADB đóng trước khi lệnh hoàn tất\".\n• Giao diện gọn hơn: bỏ các dòng hướng dẫn, ô Cập nhật chỉ hiện danh sách thay đổi."
 }
